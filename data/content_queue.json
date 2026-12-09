@@ -125,13 +125,17 @@
       "publication_type": "standalone",
       "content_type": "news",
       "reason": "La llegada de una suscripción mensual en Rust con recompensas exclusivas y perks genera mucha discusión, debate y opiniones divididas en la comunidad.",
-      "published": false,
-      "published_at": null,
-      "platform": null,
-      "post_id": null,
-      "generated_text": null,
-      "generated_at": null,
-      "priority": 2
+      "published": true,
+      "published_at": "2026-12-09T17:01:35.303285+00:00",
+      "platform": "x",
+      "post_id": "6b19896b2af99b9ca12d773e",
+      "generated_text": "Prioridad en cola oficial y cámara HD en Rust+ pagando suscripción mensual. El juego ya no es el mismo.",
+      "generated_at": "2026-12-09T17:01:35.303306+00:00",
+      "priority": 2,
+      "published_media": {
+        "type": "image",
+        "url": "https://files.facepunch.com/matt.i/2026/November/rust_founders_9_1080.jpg"
+      }
     },
     {
       "article_url": "https://rust.facepunch.com/news/skin-deep",
