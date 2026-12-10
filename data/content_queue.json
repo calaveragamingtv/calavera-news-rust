@@ -158,13 +158,17 @@
       "publication_type": "standalone",
       "content_type": "news",
       "reason": "Es la noticia más grande del devblog: el paso a un motor propio en C# con mejoras masivas de rendimiento y GPU. Es material obligatorio para un post independiente.",
-      "published": false,
-      "published_at": null,
-      "platform": null,
-      "post_id": null,
-      "generated_text": null,
-      "generated_at": null,
-      "priority": 3
+      "published": true,
+      "published_at": "2026-12-10T17:01:46.259719+00:00",
+      "platform": "x",
+      "post_id": "6b1adaf74e3b1c51d76bec93",
+      "generated_text": "Los servidores oficiales con el nuevo motor andan diez veces más rápido. Por fin vamos a dejar de sufrir el lag de CPU.",
+      "generated_at": "2026-12-10T17:01:46.259737+00:00",
+      "priority": 3,
+      "published_media": {
+        "type": "image",
+        "url": "https://files.facepunch.com/andre/2026/11/61498fdb89b5.png"
+      }
     },
     {
       "article_url": "https://rust.facepunch.com/news/skin-deep",
