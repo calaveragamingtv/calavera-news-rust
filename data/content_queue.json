@@ -190,13 +190,17 @@
       "publication_type": "standalone",
       "content_type": "news",
       "reason": "El evento competitivo insignia de Rust con 150 streamers y drops de Twitch exclusivos. Es un evento masivo que exige su propia publicación.",
-      "published": false,
-      "published_at": null,
-      "platform": null,
-      "post_id": null,
-      "generated_text": null,
-      "generated_at": null,
-      "priority": 4
+      "published": true,
+      "published_at": "2026-12-11T17:01:33.695744+00:00",
+      "platform": "x",
+      "post_id": "6b1c2c6ba005c256b6014c8e",
+      "generated_text": "Se viene Twitch Rivals con 150 creadores y drops. Ya sabemos quién va a tener el stream abierto de fondo toda la semana solo por las skins.",
+      "generated_at": "2026-12-11T17:01:33.695782+00:00",
+      "priority": 4,
+      "published_media": {
+        "type": "image",
+        "url": "https://files.facepunch.com/errn/2026/December/td_55-TR-header.jpg"
+      }
     },
     {
       "article_url": "https://rust.facepunch.com/news/skin-deep",
