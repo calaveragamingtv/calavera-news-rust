@@ -222,13 +222,17 @@
       "publication_type": "standalone",
       "content_type": "news",
       "reason": "El evento anual de Navidad sin wipe es una fecha muy esperada por la comunidad para farmear regalos y disfrutar de la temática festiva.",
-      "published": false,
-      "published_at": null,
-      "platform": null,
-      "post_id": null,
-      "generated_text": null,
-      "generated_at": null,
-      "priority": 5
+      "published": true,
+      "published_at": "2026-12-12T17:01:37.445871+00:00",
+      "platform": "x",
+      "post_id": "6b1d7defe4127730e1726ecf",
+      "generated_text": "Arranca el evento de Navidad el jueves 17 y por fin confirmaron que no hay wipe. Menos mal, recién levanté el compound.",
+      "generated_at": "2026-12-12T17:01:37.445892+00:00",
+      "priority": 5,
+      "published_media": {
+        "type": "image",
+        "url": "https://files.facepunch.com/ashley.cook/2026/November/rust_christmas_event_xmas_03.jpg"
+      }
     }
   ]
 }
