@@ -75,13 +75,17 @@
       "publication_type": "standalone",
       "content_type": "news",
       "reason": "El evento de Rustmas es una de las fechas más esperadas por la comunidad y genera mucha participación activa en el juego, ideal para anunciarlo por separado.",
-      "published": false,
-      "published_at": null,
-      "platform": null,
-      "post_id": null,
-      "generated_text": null,
-      "generated_at": null,
-      "priority": 1
+      "published": true,
+      "published_at": "2026-12-20T17:01:36.099388+00:00",
+      "platform": "x",
+      "post_id": "6b2809ed0a2e7b2b42815af7",
+      "generated_text": "Empiezan a sonar las campanitas y ya sabés que vas a morir emboscado intentando abrir tus dos regalitos.",
+      "generated_at": "2026-12-20T17:01:36.099409+00:00",
+      "priority": 1,
+      "published_media": {
+        "type": "image",
+        "url": "https://files.facepunch.com/kaan_/2026/December/16_10-31-FunnyAdamsstaghornedbeetle.jpg"
+      }
     },
     {
       "article_url": "https://rust.facepunch.com/news/merry-rustmas-26",
