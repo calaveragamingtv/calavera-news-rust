@@ -107,13 +107,17 @@
       "publication_type": "standalone",
       "content_type": "question",
       "reason": "Un concurso de decoración de bases con premios en juego siempre genera muchísimo engagement, competencia sana y respuestas de los jugadores mostrando sus creaciones.",
-      "published": false,
-      "published_at": null,
-      "platform": null,
-      "post_id": null,
-      "generated_text": null,
-      "generated_at": null,
-      "priority": 2
+      "published": true,
+      "published_at": "2026-12-21T17:01:40.820731+00:00",
+      "platform": "x",
+      "post_id": "6b295b7285150c57a8fd1ae0",
+      "generated_text": "Arman bases que parecen un búnker militar y después lloran que se aburren. Es hora de sacar al arquitecto interior y meterle espíritu navideño a ese cubo de metal.",
+      "generated_at": "2026-12-21T17:01:40.820751+00:00",
+      "priority": 2,
+      "published_media": {
+        "type": "image",
+        "url": "https://files.facepunch.com/errn/2025/12/rustmas2025.jpg"
+      }
     },
     {
       "article_url": "https://rust.facepunch.com/news/merry-rustmas-26",
