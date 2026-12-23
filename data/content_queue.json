@@ -141,13 +141,17 @@
       "publication_type": "standalone",
       "content_type": "news",
       "reason": "Los Twitch y Kick Drops son cruciales para la comunidad y los creadores de contenido, por lo que merecen un post propio para avisar a la gente.",
-      "published": false,
-      "published_at": null,
-      "platform": null,
-      "post_id": null,
-      "generated_text": null,
-      "generated_at": null,
-      "priority": 3
+      "published": true,
+      "published_at": "2026-12-23T17:01:57.655347+00:00",
+      "platform": "x",
+      "post_id": "6b2bfe829bb41d32ab4453a4",
+      "generated_text": "Toca dejar los streams de Rust corriendo en mute en dos plataformas distintas para no perderse ningún skin. Farmeo AFK oficial.",
+      "generated_at": "2026-12-23T17:01:57.655366+00:00",
+      "priority": 3,
+      "published_media": {
+        "type": "image",
+        "url": "https://files.facepunch.com/kaan_/2026/December/16_10-39-CuteGecko.jpg"
+      }
     },
     {
       "article_url": "https://rust.facepunch.com/news/merry-rustmas-26",
