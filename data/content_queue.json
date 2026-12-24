@@ -180,13 +180,17 @@
       "publication_type": "standalone",
       "content_type": "curiosity",
       "reason": "Los nuevos skins de pago y especialmente la máscara facial de cascanueces que abre la boca al hablar por mic generan gracia y conversación inmediata.",
-      "published": false,
-      "published_at": null,
-      "platform": null,
-      "post_id": null,
-      "generated_text": null,
-      "generated_at": null,
-      "priority": 4
+      "published": true,
+      "published_at": "2026-12-24T17:01:56.813786+00:00",
+      "platform": "x",
+      "post_id": "6b2d500217c09749fe09d5bc",
+      "generated_text": "La Metal Facemask de cascanueces abre la boca cuando hablás por mic. Preparate para escuchar gritos y toxiqueadas con la mandíbula articulada.",
+      "generated_at": "2026-12-24T17:01:56.813806+00:00",
+      "priority": 4,
+      "published_media": {
+        "type": "image",
+        "url": "https://files.facepunch.com/matt.i/2026/December/rust_xmas2026_nutcrackermask_01_01.jpg"
+      }
     },
     {
       "article_url": "https://rust.facepunch.com/news/merry-rustmas-26",
