@@ -212,13 +212,17 @@
       "publication_type": "standalone",
       "content_type": "news",
       "reason": "Mencionar el force wipe, el resumen anual y los adelantos del enfoque en combate para febrero genera mucha expectativa de cara al futuro del juego.",
-      "published": false,
-      "published_at": null,
-      "platform": null,
-      "post_id": null,
-      "generated_text": null,
-      "generated_at": null,
-      "priority": 5
+      "published": true,
+      "published_at": "2026-12-25T17:01:58.456484+00:00",
+      "platform": "x",
+      "post_id": "6b2ea1849150bd720a52acb8",
+      "generated_text": "Arranca enero con force wipe y ya prometen que febrero arranca con cambios de combate. Ojalá no toquen lo único que funciona por una vez.",
+      "generated_at": "2026-12-25T17:01:58.456505+00:00",
+      "priority": 5,
+      "published_media": {
+        "type": "image",
+        "url": "https://files.facepunch.com/kaan_/2026/December/17_12-42-DelayedTanager.jpg"
+      }
     }
   ]
 }
